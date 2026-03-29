@@ -1,0 +1,6 @@
+console.log("Hello World")
+console.log("This is my first javascript page")
+
+const prompt = require("prompt-sync")() // Thi sis how we collect user input in javascript by first typing npm install prompt-sync in you rterminal
+const name = prompt("What is your name ")
+console.log("Hello" , name , "Thanks for writing your first Javascript page")

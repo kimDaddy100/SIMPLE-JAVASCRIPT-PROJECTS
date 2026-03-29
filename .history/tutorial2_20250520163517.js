@@ -1,0 +1,46 @@
+const prompt = require("prompt-sync")()
+
+while(true){
+    const Num1 = parseFloat(prompt("Enter Number 1: "))
+    if (isNaN (Num1)) { 
+        console.log("Invalid Input")
+    } else {
+        break
+    }
+}
+while(true){
+    const Num2 = parseFloat(prompt("Enter Number 2: "))
+    if (isNaN (Num2)) { 
+        console.log("Invalid Input")
+    } else {
+        break
+    }
+}
+const operator = prompt("Enter sign: ")
+
+let result;
+let valid = true;
+switch(operator){
+    case "+":
+        result = Num1 + Num2
+        break;
+
+    case "-":
+        result = Num1 - Num2
+        break;
+
+    case "*":
+        result = Num1 * Num2
+        break;
+
+    case "/":
+        result = Num1 / Num2
+        break;
+
+    default:
+        console.log("Invalid")
+        valid = false;
+        break
+} 
+//if (valid)
+    console.log(Num1, operator, Num2, "=", result)

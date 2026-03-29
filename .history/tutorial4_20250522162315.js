@@ -1,0 +1,20 @@
+const prompt = require("prompt-sync")()
+
+console.log("Calculating the area of a circle: ")
+const radius = parseFloat(prompt("\nEnter the radius of the circle: "))
+const pi  = 3.14
+
+// const area = (pi * radius * radius)
+// console.log("\nThe area of the circle is : ", area)
+function calcArea(){
+        console.log("\nThe area of the circle is : ", area)
+    if(radius < 0){
+        
+    }
+}
+
+console.log("The radius of the circle is :", radius)
+console.log("The pi for the circle is: ", pi)
+console.log()
+
+calcArea()

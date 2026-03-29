@@ -1,0 +1,17 @@
+const prompt = require("prompt-sync")()
+
+function printInfo(){
+    console.log("Contact Management Systems")
+    console.log("_._._._._._._._._._._._._._._._._._._._._._._._._._._")
+    console.log("1. Add a Contact")
+    console.log("2. Delete a Contact")
+    console.log("3. View Contacts")
+    console.log("4. Search Contacts")
+    console.log("5. Exit")
+}
+
+printInfo()
+
+while(true){
+
+}

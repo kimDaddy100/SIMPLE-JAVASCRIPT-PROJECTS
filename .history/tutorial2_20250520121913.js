@@ -1,0 +1,33 @@
+const prompt = require("prompt-sync")()
+
+const Num1 = parseInt(prompt("Enter Number 1: "))
+const Num2 = parseInt(prompt("Enter Number 2: "))
+const operator = prompt("Enter sign: ")
+
+let result;
+let valid = true;
+switch(operator){
+    case"+":
+    result = Num1 + Num2
+    break;
+
+    case"-":
+    result = Num1 - Num2
+    break;
+
+    case"*":
+    result = Num1 * Num2
+    break;
+
+    case "/":
+        result = Num1 / Num2
+    break;
+    default:result = Num1 / Num2
+    break;
+    default:
+
+    
+        console.log("Invalid")
+        valid = false;
+        break
+} 

@@ -1,0 +1,14 @@
+const prompt = require("prompt-sync")()
+
+console.log("Calculating the area of a circle: \n")
+
+const radius = prompt("Enter the radius for the circle: \n")
+
+const pi = 3.14
+
+function calcArea(){
+    if()
+    const area = pi * radius * radius
+}
+
+calcArea()

@@ -1,0 +1,38 @@
+/*console.log("Hello World")
+console.log("This is my first javascript page")
+
+operators like ===, ==, !=, !==, >, <, >=, <=
+
+const prompt = require("prompt-sync")() // Thi sis how we collect user input in javascript by first typing npm install prompt-sync in your terminal
+const name = prompt("What is your name ")
+console.log("Hello" , name , "Thanks for writing your first Javascript page")*/
+
+const prompt = require("prompt-sync")()
+const name = prompt("What is your name? ")
+console.log("Hello" ,name, "Welcome to our game")
+
+const play_game = prompt("Do you want to play the game? ")
+
+if(play_game.toLowerCase() === 'yes'){
+    console.log("Let's play the game")
+    // Game Logic
+    const leftOrRight = prompt("You enter a maze, do you want to go left or right")
+    if( leftOrRight === "left"){
+        console.log("You go left and see a bridge...")
+        const cross = prompt("Do you wanna cross the bridge? ")
+        if(cross === "yes"){
+            console.log("You have crossed the bridge, Do you wanna walk to the park? ")
+        }
+        else {
+            console.log("You don't wanna cross the bridge, Your going back to the start ")
+        }
+    } else {
+        console.log
+    }
+} 
+else  if (play_game.toLowerCase() === 'no'){
+    console.log("Okay :(" , "Quitting Game")
+} 
+else {
+    console.log("Invalid Input ...")
+}

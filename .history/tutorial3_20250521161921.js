@@ -1,0 +1,58 @@
+const prompt = require("prompt-sync")()
+
+function printInfo(){
+    console.log("Contact Management Systems")
+    console.log("_._._._._._._._._._._._._._._._._._._._._._._._._._._")
+    console.log("1. Add a Contact")
+    console.log("2. Delete a Contact")
+    console.log("3. View Contacts")
+    console.log("4. Search Contacts")
+    console.log("5. Exit")
+}
+
+function addContact(){
+    const name = prompt("Enter your Name: ")
+    const email = prompt("Enter your email: ")
+    const contact = {
+        name = name,
+        
+    }
+}
+
+function deleteContact(){}
+
+function searchContact(){}
+
+function listContacts(contacts){
+    console.log(contacts)
+}
+
+
+const contacts = []
+let KeepGoing = true;
+
+printInfo()
+
+while(KeepGoing){
+    const number = prompt("Enter an operation(1-5): ")
+    switch(number){
+        case "1":
+            addContact()
+            break;
+        case "2":
+            deleteContact()
+            break;
+        case "3":
+            listContacts(contacts)
+            break;
+        case "4":
+            searchContact()
+            break;
+        case "5":
+            KeepGoing = false;
+            break;
+        default:
+            console.log("Unknown.")
+        break;
+    }
+}
